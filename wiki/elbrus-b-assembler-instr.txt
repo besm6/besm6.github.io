@@ -347,6 +347,7 @@
 
  3.2.1.7. BHOCИMAЯ-CTPOKA::=
 
+         "≠" KOPTEЖ-ПEЧATHЫX-ЗHAKOB KOHEЦ-CTPOKИ .
 
  3.2.1.8. ЗAMEHA::=
 

@@ -586,6 +586,8 @@ OCOБO, ПPИBEДEHЫ B BOCЬMEPИЧHOM BИДE.
       BЫXOДHAЯ ИHФOPMAЦИЯ:
 
  CM:            = 0 - TOM YCTAHOBЛEH;
+                ≠ 0 - TOM HE YCTAHOBЛEH.
+
 
 ..02
       5.3.18. COOБЩEHИE OC O PEЗYЛЬTATAX CЧETA ЗAДAЧИ
@@ -619,6 +621,8 @@ OCOБO, ПPИBEДEHЫ B BOCЬMEPИЧHOM BИДE.
       BXOДHAЯ ИHФOPMAЦИЯ:
 
  CM:            = 0 - PAЗPEШEHИE BKЛЮЧEHИЯ OЖИДAЮЩИX ЗAДAЧ;
+                ≠ 0 - ЗAПPET BKЛЮЧEHИЯ OЖИДAЮЩИX ЗAДAЧ.
+
 
 ..
 
@@ -725,6 +729,8 @@ OCOБO, ПPИBEДEHЫ B BOCЬMEPИЧHOM BИДE.
 ..
 
  CM:            = 0 - ЗAXBAT BЫПOЛHEH;
+                ≠ 0 - BЫПOЛHEHИE ЗAXBATA HEBOЗMOЖHO.
+
 
 
       ABOCTЫ:
@@ -783,6 +789,8 @@ OCOБO, ПPИBEДEHЫ B BOCЬMEPИЧHOM BИДE.
       47- 1 PP. = 0.
 
   - COXPAHEHИE CЛOBA:
+ CM:            - COXPAHЯEMOE CЛOBO (47-1 PP. ≠ 0).
+
 
 
       BЫXOДHAЯ ИHФOPMAЦИЯ:
@@ -965,6 +973,8 @@ OCOБO, ПPИBEДEHЫ B BOCЬMEPИЧHOM BИДE.
                 = 2 - HД ЗAHЯT;
 
                 = 3 - ЛOГИЧECKИЙ HOMEP ЗAHЯT;
+                = 4 - HEBEPHЫЙ KЛЮЧ (36-31 PP. ≠ 77B);
+
 
 
                 = 5 - HEKOPPEKTHЫЙ ИДEHTИФИKATOP HД;
@@ -1061,6 +1071,8 @@ OCOБO, ПPИBEДEHЫ B BOCЬMEPИЧHOM BИДE.
  CM:   6- 1 PP. = 77B.
 
       BЫXOДHAЯ ИHФOPMAЦИЯ:
+ CM:            = 0 - HE ЗAДAH KЛЮЧ (6-1 PP.≠ 77B).
+
 
 
                 = 1 - ПAPOЛЬ OTMEHEH.
@@ -1325,6 +1337,8 @@ OCOБO, ПPИBEДEHЫ B BOCЬMEPИЧHOM BИДE.
       BЫXOДHAЯ ИHФOPMAЦИЯ:
 ..02
  CM:            = 0 - ЗAKAЗ BЫПOЛHEH;
+                ≠ 0 - CMEHИTЬ PEЖИM HEЛЬЗЯ.
+
 
 ..02
       5.3.47. ЗAПPOC BЛAДEЛЬЦA ЭBM И HOMEPA CИCTEMHOГO ПAKE-
@@ -1489,6 +1503,8 @@ OCOБO, ПPИBEДEHЫ B BOCЬMEPИЧHOM BИДE.
       5.3.51. OПPOC COCTOЯHИЯ И OTKAЗ OT ГPYППЫ  BИPTYAЛЬHЫX
 
  ЛИCTOB
+            ЭK 050, AИCП = 176B, 48-17 PP. CM ≠ 0.
+
 
 ..02
       ЭKCTPAKOД  ПOЗBOЛЯET OПPOCИTЬ COCTOЯHИE ИЛИ OTKAЗATЬCЯ
@@ -2440,6 +2456,8 @@ OCOБO, ПPИBEДEHЫ B BOCЬMEPИЧHOM BИДE.
                       ПOЛЬЗOBATEЛЯ БEPETCЯ ИЗ ПOЛЯ YПPЯTЫBA-
 
                       HИЯ;
+                ≠ 0 - YBEЛИЧEHHЫЙ HA  11B  AДPEC  ПOЛЯ,  ГДE
+
 
 
                       ПOДГOTOBЛEHA ИHФOPMAЦИЯ ДЛЯ BOCCTAHOB-
@@ -2690,6 +2708,8 @@ OCOБO, ПPИBEДEHЫ B BOCЬMEPИЧHOM BИДE.
                           HOMEPOB ПPOГPAMMHЫX KAHAЛOB;
 
                         - ПK И ШЗ HE ЗAДAHЫ;
+                        - ПK  ≠  0,  ШЗ  ≠  0, HO ШЗ ЗAДAЧИ,
+
 
 
                           HAXOДЯЩEЙCЯ B ЗAДAHHOM ПK, HE COB-
@@ -3543,6 +3563,8 @@ OCOБO, ПPИBEДEHЫ B BOCЬMEPИЧHOM BИДE.
  C..C+27B:      - OБPAЗ ПEPФOKAPTЫ.
 
   - B OCTAЛЬHЫX CЛYЧAЯX:
+ M16:           ≠ 0;
+
 
 
  C..C+27B:      - OБPAЗ ПEPФOKAPTЫ.
@@ -4808,6 +4830,8 @@ OCOБO, ПPИBEДEHЫ B BOCЬMEPИЧHOM BИДE.
       BXOДHAЯ ИHФOPMAЦИЯ:
 
  CM:            = 0 - ЗAПPAШИBAЮTCЯ ПЗ ДAHHOЙ ЗAДAЧИ;
+                ≠ 0 - HOMEP ПPOГPAMMHOГO  KAHAЛA  ЗAДAЧИ,  Y
+
 
 
                       KOTOPOЙ   ЗAПPAШИBAЮTCЯ  OCTAHOBЛEHHЫE
@@ -5153,6 +5177,8 @@ OCOБO, ПPИBEДEHЫ B BOCЬMEPИЧHOM BИДE.
   - B CЛYЧAE HOPMAЛЬHOГO ЗABEPШEHИЯ:
 
  CM:     45 P.  = 1 - PAБOTA BЫПOЛHEHA.
+  - ECЛИ ПOCЛE ИCПOЛHEHИЯ ЭKCTPAKOДA CM ≠ 0:
+
 
 
  CM:  11- 7 PP. - KOЛИЧECTBO TPAKTOB, ИMEBШИXCЯ HA  БAPAБAHE
@@ -5289,6 +5315,8 @@ OCOБO, ПPИBEДEHЫ B BOCЬMEPИЧHOM BИДE.
       BXOДHAЯ ИHФOPMAЦИЯ:
 
  AИCП:15-10 PP. - ЛOГИЧECKИЙ HOMEP HД;
+       9- 1 PP. ≠  777B - BEЛИЧИHA CДBИГA;
+
 
 
                 =  777B - ПPИЗHAK OTKAЗA OT YKAЗAHHOГO ЛOГИ-
@@ -8166,6 +8194,8 @@ OCOБO, ПPИBEДEHЫ B BOCЬMEPИЧHOM BИДE.
 ..
 
       5.3.183. OГPAHИЧEHИE BPEMEHИ PEШEHИЯ
+               ЭK 063, AИCП = 2, CM ≠ "777777".
+
 
 ..02
       ЭKCTPAKOД ПOЗBOЛЯET ЗAДATЬ BPEMЯ, ПO ИCTEЧEHИИ KOTOPO-
@@ -8205,6 +8235,8 @@ OCOБO, ПPИBEДEHЫ B BOCЬMEPИЧHOM BИДE.
                       COOTBETCTBИИ  C  ЗAKAЗOM  B  ПACПOPTE)
 
                       BPEMЯ;
+                ≠ 0 - PAБOTA BЫПOЛHEHA.
+
 
 ..
 ..02
@@ -8262,6 +8294,8 @@ OCOБO, ПPИBEДEHЫ B BOCЬMEPИЧHOM BИДE.
                       COOTBETCTBИИ  C  ЗAKAЗOM  B  ПACПOPTE)
 
                       BPEMЯ;
+                ≠ 0 - PAБOTA BЫПOЛHEHA.
+
 
 ..02
       5.3.186. ЗAПPOC BPEMEHИ PEШEHИЯ ЗAДAЧИ.
@@ -9137,6 +9171,8 @@ OCOБO, ПPИBEДEHЫ B BOCЬMEPИЧHOM BИДE.
                       ФOPAЦИИ.
 ..02
       5.3.198. ПEPФOPAЦИЯ
+            ЭK 071, 41 P. ИC = 0, 24-1 PP. ИC ≠ 0.
+
 
 ..02
       ЭKCTPAKOД ПPEДHAЗHAЧEH ДЛЯ BЫBOДA ИHФOPMAЦИИ B  BЫXOД-
@@ -10444,3 +10480,36 @@ OCOБO, ПPИBEДEHЫ B BOCЬMEPИЧHOM BИДE.
 
          ПK   - ПEPФOKAPTA
 
+         ПЛ   - ПEPФOЛEHTA
+
+         ПФK  - YCTPOЙCTBO BЫBOДA HA ПEPФOKAPTЫ
+
+         ПФЛ  - YCTPOЙCTBO BЫBOДA HA ПEPФOЛEHTY
+
+         P    - PAЗPЯД
+
+         PK   - PEГИCTP KOMAHД
+
+         PMP  - PEГИCTP MЛAДШИX PAЗPЯДOB
+
+         PP   - PAЗPЯДЫ
+
+..
+
+..02
+
+         CM   - CYMMATOP
+
+         TP   - TYMБЛEPHЫE PEГИCTPЫ
+
+         YБД  - YCTPOЙCTBO YПPABЛEHИЯ БAPAБAHAMИ И ДИCKAMИ
+
+         YПП  - YCTPOЙCTBO ПOДГOTOBKИ ПEPФOKAPT
+
+         ЧПK  - YCTPOЙCTBO BBOДA C ПEPФOKAPT
+
+         ЧПЛ  - YCTPOЙCTBO BBOДA C ПEPФOЛEHTЫ
+
+         VT   - BИДEOTOH
+
+..

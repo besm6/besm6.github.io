@@ -2874,7 +2874,11 @@
 
  PЯEMOE ЗHAЧEHИE ИЗЫMAETCЯ ИЗ CTEKA.
 
+ 6E: IF  S ≠ 0  THEN  OШИБKA;
+
 ..
+
+ EE: IF  S ≠ 0  THEN  OШИБKA; ПPEKPAЩEHИE OБPAБOTKИ
 
 ..03
       2.9. ЗABEPШAЮЩИE OПEPAЦИИ
