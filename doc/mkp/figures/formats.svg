@@ -1,0 +1,277 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="890" viewBox="0 0 940 890">
+<rect width="940" height="890" fill="white"/>
+<text x="20" y="16" font-family="Helvetica, Arial, sans-serif" font-size="15.6" fill="#333333" text-anchor="start" font-weight="bold">Scalar, 16 bits</text>
+<rect x="20" y="40" width="57" height="30" fill="#f5f5f5" stroke="#999999" stroke-width="1.2"/>
+<text x="48.5" y="59.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">0</text>
+<text x="48.5" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="middle">15</text>
+<rect x="77" y="40" width="336.2" height="30" fill="#f5f5f5" stroke="#999999" stroke-width="1.2"/>
+<text x="245.1" y="59.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">op</text>
+<text x="80" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">14</text>
+<text x="410.2" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">9</text>
+<rect x="413.2" y="40" width="112.8" height="30" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.2"/>
+<text x="469.6" y="59.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">S</text>
+<text x="416.2" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">8</text>
+<text x="523" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">7</text>
+<rect x="526" y="40" width="394" height="30" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.2"/>
+<text x="723" y="59.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">S, R or constant</text>
+<text x="529" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">6</text>
+<text x="917" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">0</text>
+<text x="20" y="96" font-family="Helvetica, Arial, sans-serif" font-size="15.6" fill="#333333" text-anchor="start" font-weight="bold">Control register moves (102)</text>
+<rect x="20" y="120" width="196.75" height="30" fill="#f5f5f5" stroke="#999999" stroke-width="1.2"/>
+<text x="118.38" y="139.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">code</text>
+<text x="23" y="115" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">31</text>
+<text x="213.75" y="115" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">25</text>
+<rect x="216.75" y="120" width="28" height="30" fill="#ffffff" stroke="#bbbbbb" stroke-width="1.2"/>
+<text x="230.75" y="139.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">–</text>
+<text x="230.75" y="115" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="middle">24</text>
+<rect x="244.75" y="120" width="112.6" height="30" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.2"/>
+<text x="301.05" y="139.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">A</text>
+<text x="247.75" y="115" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">23</text>
+<text x="354.35" y="115" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">20</text>
+<rect x="357.35" y="120" width="140.6" height="30" fill="#ffffff" stroke="#bbbbbb" stroke-width="1.2"/>
+<text x="427.65" y="139.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">–</text>
+<text x="360.35" y="115" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">19</text>
+<text x="494.95" y="115" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">15</text>
+<rect x="497.95" y="120" width="140.6" height="30" fill="#f5f5f5" stroke="#999999" stroke-width="1.2"/>
+<text x="568.25" y="139.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">sub</text>
+<text x="500.95" y="115" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">14</text>
+<text x="635.55" y="115" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">10</text>
+<rect x="638.55" y="120" width="252.8" height="30" fill="#ffffff" stroke="#bbbbbb" stroke-width="1.2"/>
+<text x="764.95" y="139.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">–</text>
+<text x="641.55" y="115" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">9</text>
+<text x="888.35" y="115" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">1</text>
+<rect x="891.35" y="120" width="28.65" height="30" fill="#f5f5f5" stroke="#999999" stroke-width="1.2"/>
+<text x="905.68" y="139.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">s</text>
+<text x="905.68" y="115" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="middle">0</text>
+<text x="20" y="176" font-family="Helvetica, Arial, sans-serif" font-size="15.6" fill="#333333" text-anchor="start" font-weight="bold">Group transfers (104), first halfword</text>
+<rect x="20" y="200" width="196.75" height="30" fill="#f5f5f5" stroke="#999999" stroke-width="1.2"/>
+<text x="118.38" y="219.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">code</text>
+<text x="23" y="195" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">31</text>
+<text x="213.75" y="195" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">25</text>
+<rect x="216.75" y="200" width="28" height="30" fill="#fff2cc" stroke="#d6b656" stroke-width="1.2"/>
+<text x="230.75" y="219.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">B</text>
+<text x="230.75" y="195" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="middle">24</text>
+<rect x="244.75" y="200" width="252.94" height="30" fill="#fff2cc" stroke="#d6b656" stroke-width="1.2"/>
+<text x="371.22" y="219.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">count − 1</text>
+<text x="247.75" y="195" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">23</text>
+<text x="494.69" y="195" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">15</text>
+<rect x="497.69" y="200" width="140.6" height="30" fill="#f5f5f5" stroke="#999999" stroke-width="1.2"/>
+<text x="567.99" y="219.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">sub</text>
+<text x="500.69" y="195" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">14</text>
+<text x="635.29" y="195" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">10</text>
+<rect x="638.29" y="200" width="56.8" height="30" fill="#fff2cc" stroke="#d6b656" stroke-width="1.2"/>
+<text x="666.69" y="219.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">T</text>
+<text x="641.29" y="195" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">9</text>
+<text x="692.09" y="195" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">8</text>
+<rect x="695.09" y="200" width="28" height="30" fill="#fff2cc" stroke="#d6b656" stroke-width="1.2"/>
+<text x="709.09" y="219.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">L</text>
+<text x="709.09" y="195" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="middle">7</text>
+<rect x="723.09" y="200" width="196.91" height="30" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.2"/>
+<text x="821.55" y="219.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">first R, A or D</text>
+<text x="726.09" y="195" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">6</text>
+<text x="917" y="195" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">0</text>
+<text x="20" y="256" font-family="Helvetica, Arial, sans-serif" font-size="15.6" fill="#333333" text-anchor="start" font-weight="bold">Index arithmetic (110)</text>
+<rect x="20" y="280" width="196.75" height="30" fill="#f5f5f5" stroke="#999999" stroke-width="1.2"/>
+<text x="118.38" y="299.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">code</text>
+<text x="23" y="275" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">31</text>
+<text x="213.75" y="275" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">25</text>
+<rect x="216.75" y="280" width="28" height="30" fill="#fff2cc" stroke="#d6b656" stroke-width="1.2"/>
+<text x="230.75" y="299.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">O</text>
+<text x="230.75" y="275" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="middle">24</text>
+<rect x="244.75" y="280" width="112.75" height="30" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.2"/>
+<text x="301.13" y="299.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">I op</text>
+<text x="247.75" y="275" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">23</text>
+<text x="354.5" y="275" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">20</text>
+<rect x="357.5" y="280" width="28" height="30" fill="#f5f5f5" stroke="#999999" stroke-width="1.2"/>
+<text x="371.5" y="299.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">0</text>
+<text x="371.5" y="275" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="middle">19</text>
+<rect x="385.5" y="280" width="112.19" height="30" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.2"/>
+<text x="441.6" y="299.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">I res</text>
+<text x="388.5" y="275" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">18</text>
+<text x="494.69" y="275" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">15</text>
+<rect x="497.69" y="280" width="84.6" height="30" fill="#fff2cc" stroke="#d6b656" stroke-width="1.2"/>
+<text x="539.99" y="299.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">P</text>
+<text x="500.69" y="275" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">14</text>
+<text x="579.29" y="275" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">12</text>
+<rect x="582.29" y="280" width="56.6" height="30" fill="#fff2cc" stroke="#d6b656" stroke-width="1.2"/>
+<text x="610.59" y="299.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">AO</text>
+<text x="585.29" y="275" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">11</text>
+<text x="635.89" y="275" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">10</text>
+<rect x="638.89" y="280" width="56.8" height="30" fill="#fff2cc" stroke="#d6b656" stroke-width="1.2"/>
+<text x="667.29" y="299.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">T</text>
+<text x="641.89" y="275" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">9</text>
+<text x="692.69" y="275" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">8</text>
+<rect x="695.69" y="280" width="28" height="30" fill="#ffffff" stroke="#bbbbbb" stroke-width="1.2"/>
+<text x="709.69" y="299.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">–</text>
+<text x="709.69" y="275" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="middle">7</text>
+<rect x="723.69" y="280" width="196.31" height="30" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.2"/>
+<text x="821.85" y="299.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">R, I or constant</text>
+<text x="726.69" y="275" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">6</text>
+<text x="917" y="275" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">0</text>
+<text x="20" y="336" font-family="Helvetica, Arial, sans-serif" font-size="15.6" fill="#333333" text-anchor="start" font-weight="bold">Descriptor moves (111)</text>
+<rect x="20" y="360" width="196.75" height="30" fill="#f5f5f5" stroke="#999999" stroke-width="1.2"/>
+<text x="118.38" y="379.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">code</text>
+<text x="23" y="355" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">31</text>
+<text x="213.75" y="355" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">25</text>
+<rect x="216.75" y="360" width="140.6" height="30" fill="#ffffff" stroke="#bbbbbb" stroke-width="1.2"/>
+<text x="287.05" y="379.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">–</text>
+<text x="219.75" y="355" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">24</text>
+<text x="354.35" y="355" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">20</text>
+<rect x="357.35" y="360" width="140.6" height="30" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.2"/>
+<text x="427.65" y="379.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">D</text>
+<text x="360.35" y="355" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">19</text>
+<text x="494.95" y="355" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">15</text>
+<rect x="497.95" y="360" width="140.6" height="30" fill="#f5f5f5" stroke="#999999" stroke-width="1.2"/>
+<text x="568.25" y="379.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">sub</text>
+<text x="500.95" y="355" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">14</text>
+<text x="635.55" y="355" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">10</text>
+<rect x="638.55" y="360" width="56.8" height="30" fill="#fff2cc" stroke="#d6b656" stroke-width="1.2"/>
+<text x="666.95" y="379.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">T</text>
+<text x="641.55" y="355" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">9</text>
+<text x="692.35" y="355" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">8</text>
+<rect x="695.35" y="360" width="28" height="30" fill="#ffffff" stroke="#bbbbbb" stroke-width="1.2"/>
+<text x="709.35" y="379.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">–</text>
+<text x="709.35" y="355" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="middle">7</text>
+<rect x="723.35" y="360" width="196.65" height="30" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.2"/>
+<text x="821.68" y="379.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">R or D</text>
+<text x="726.35" y="355" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">6</text>
+<text x="917" y="355" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">0</text>
+<text x="20" y="416" font-family="Helvetica, Arial, sans-serif" font-size="15.6" fill="#333333" text-anchor="start" font-weight="bold">R window (112)</text>
+<rect x="20" y="440" width="196.75" height="30" fill="#f5f5f5" stroke="#999999" stroke-width="1.2"/>
+<text x="118.38" y="459.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">code</text>
+<text x="23" y="435" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">31</text>
+<text x="213.75" y="435" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">25</text>
+<rect x="216.75" y="440" width="84.6" height="30" fill="#ffffff" stroke="#bbbbbb" stroke-width="1.2"/>
+<text x="259.05" y="459.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">–</text>
+<text x="219.75" y="435" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">24</text>
+<text x="298.35" y="435" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">22</text>
+<rect x="301.35" y="440" width="196.75" height="30" fill="#d5e8d4" stroke="#82b366" stroke-width="1.2"/>
+<text x="399.73" y="459.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">base</text>
+<text x="304.35" y="435" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">21</text>
+<text x="495.1" y="435" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">15</text>
+<rect x="498.1" y="440" width="140.6" height="30" fill="#f5f5f5" stroke="#999999" stroke-width="1.2"/>
+<text x="568.4" y="459.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">sub</text>
+<text x="501.1" y="435" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">14</text>
+<text x="635.7" y="435" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">10</text>
+<rect x="638.7" y="440" width="84.8" height="30" fill="#ffffff" stroke="#bbbbbb" stroke-width="1.2"/>
+<text x="681.1" y="459.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">–</text>
+<text x="641.7" y="435" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">9</text>
+<text x="720.5" y="435" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">7</text>
+<rect x="723.5" y="440" width="196.5" height="30" fill="#d5e8d4" stroke="#82b366" stroke-width="1.2"/>
+<text x="821.75" y="459.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">limit</text>
+<text x="726.5" y="435" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">6</text>
+<text x="917" y="435" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">0</text>
+<text x="20" y="496" font-family="Helvetica, Arial, sans-serif" font-size="15.6" fill="#333333" text-anchor="start" font-weight="bold">Jumps, loops, calls (115, 117, 120–123, 125–127)</text>
+<rect x="20" y="520" width="196.75" height="30" fill="#f5f5f5" stroke="#999999" stroke-width="1.2"/>
+<text x="118.38" y="539.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">code</text>
+<text x="23" y="515" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">31</text>
+<text x="213.75" y="515" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">25</text>
+<rect x="216.75" y="520" width="29" height="30" fill="#f5f5f5" stroke="#999999" stroke-width="1.2"/>
+<text x="231.25" y="539.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">z</text>
+<text x="231.25" y="515" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="middle">24</text>
+<rect x="245.75" y="520" width="112.6" height="30" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.2"/>
+<text x="302.05" y="539.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">I</text>
+<text x="248.75" y="515" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">23</text>
+<text x="355.35" y="515" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">20</text>
+<rect x="358.35" y="520" width="561.65" height="30" fill="#d5e8d4" stroke="#82b366" stroke-width="1.2"/>
+<text x="639.18" y="539.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">halfword offset</text>
+<text x="361.35" y="515" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">19</text>
+<text x="917" y="515" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">0</text>
+<text x="20" y="576" font-family="Helvetica, Arial, sans-serif" font-size="15.6" fill="#333333" text-anchor="start" font-weight="bold">Jump by a bit of S (124)</text>
+<rect x="20" y="600" width="196.75" height="30" fill="#f5f5f5" stroke="#999999" stroke-width="1.2"/>
+<text x="118.38" y="619.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">code</text>
+<text x="23" y="595" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">31</text>
+<text x="213.75" y="595" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">25</text>
+<rect x="216.75" y="600" width="56.6" height="30" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.2"/>
+<text x="245.05" y="619.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">S</text>
+<text x="219.75" y="595" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">24</text>
+<text x="270.35" y="595" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">23</text>
+<rect x="273.35" y="600" width="84.75" height="30" fill="#f5f5f5" stroke="#999999" stroke-width="1.2"/>
+<text x="315.73" y="619.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">cond</text>
+<text x="276.35" y="595" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">22</text>
+<text x="355.1" y="595" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">20</text>
+<rect x="358.1" y="600" width="561.9" height="30" fill="#d5e8d4" stroke="#82b366" stroke-width="1.2"/>
+<text x="639.05" y="619.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">halfword offset</text>
+<text x="361.1" y="595" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">19</text>
+<text x="917" y="595" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">0</text>
+<text x="20" y="656" font-family="Helvetica, Arial, sans-serif" font-size="15.6" fill="#333333" text-anchor="start" font-weight="bold">Begin of a vector operation (105)</text>
+<rect x="20" y="680" width="196.75" height="30" fill="#f5f5f5" stroke="#999999" stroke-width="1.2"/>
+<text x="118.38" y="699.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">code</text>
+<text x="23" y="675" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">31</text>
+<text x="213.75" y="675" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">25</text>
+<rect x="216.75" y="680" width="28" height="30" fill="#fff2cc" stroke="#d6b656" stroke-width="1.2"/>
+<text x="230.75" y="699.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">B</text>
+<text x="230.75" y="675" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="middle">24</text>
+<rect x="244.75" y="680" width="112.6" height="30" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.2"/>
+<text x="301.05" y="699.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">I</text>
+<text x="247.75" y="675" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">23</text>
+<text x="354.35" y="675" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">20</text>
+<rect x="357.35" y="680" width="140.6" height="30" fill="#ffffff" stroke="#bbbbbb" stroke-width="1.2"/>
+<text x="427.65" y="699.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">–</text>
+<text x="360.35" y="675" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">19</text>
+<text x="494.95" y="675" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">15</text>
+<rect x="497.95" y="680" width="140.6" height="30" fill="#f5f5f5" stroke="#999999" stroke-width="1.2"/>
+<text x="568.25" y="699.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">sub</text>
+<text x="500.95" y="675" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">14</text>
+<text x="635.55" y="675" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">10</text>
+<rect x="638.55" y="680" width="56.88" height="30" fill="#fff2cc" stroke="#d6b656" stroke-width="1.2"/>
+<text x="666.99" y="699.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">VO</text>
+<text x="641.55" y="675" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">9</text>
+<text x="692.43" y="675" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">8</text>
+<rect x="695.43" y="680" width="224.57" height="30" fill="#ffffff" stroke="#bbbbbb" stroke-width="1.2"/>
+<text x="807.71" y="699.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">–</text>
+<text x="698.43" y="675" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">7</text>
+<text x="917" y="675" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">0</text>
+<text x="20" y="736" font-family="Helvetica, Arial, sans-serif" font-size="15.6" fill="#333333" text-anchor="start" font-weight="bold">Vector in memory (134, 136)</text>
+<rect x="20" y="760" width="196.75" height="30" fill="#f5f5f5" stroke="#999999" stroke-width="1.2"/>
+<text x="118.38" y="779.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">code</text>
+<text x="23" y="755" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">31</text>
+<text x="213.75" y="755" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">25</text>
+<rect x="216.75" y="760" width="28" height="30" fill="#fff2cc" stroke="#d6b656" stroke-width="1.2"/>
+<text x="230.75" y="779.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">B</text>
+<text x="230.75" y="755" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="middle">24</text>
+<rect x="244.75" y="760" width="112.6" height="30" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.2"/>
+<text x="301.05" y="779.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">A</text>
+<text x="247.75" y="755" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">23</text>
+<text x="354.35" y="755" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">20</text>
+<rect x="357.35" y="760" width="140.6" height="30" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.2"/>
+<text x="427.65" y="779.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">D</text>
+<text x="360.35" y="755" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">19</text>
+<text x="494.95" y="755" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">15</text>
+<rect x="497.95" y="760" width="140.6" height="30" fill="#f5f5f5" stroke="#999999" stroke-width="1.2"/>
+<text x="568.25" y="779.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">op</text>
+<text x="500.95" y="755" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">14</text>
+<text x="635.55" y="755" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">10</text>
+<rect x="638.55" y="760" width="56.8" height="30" fill="#fff2cc" stroke="#d6b656" stroke-width="1.2"/>
+<text x="666.95" y="779.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">T</text>
+<text x="641.55" y="755" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">9</text>
+<text x="692.35" y="755" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">8</text>
+<rect x="695.35" y="760" width="28" height="30" fill="#fff2cc" stroke="#d6b656" stroke-width="1.2"/>
+<text x="709.35" y="779.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">H</text>
+<text x="709.35" y="755" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="middle">7</text>
+<rect x="723.35" y="760" width="196.65" height="30" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.2"/>
+<text x="821.68" y="779.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">R</text>
+<text x="726.35" y="755" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">6</text>
+<text x="917" y="755" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">0</text>
+<text x="20" y="816" font-family="Helvetica, Arial, sans-serif" font-size="15.6" fill="#333333" text-anchor="start" font-weight="bold">Other vector operations (130–133)</text>
+<rect x="20" y="840" width="196.75" height="30" fill="#f5f5f5" stroke="#999999" stroke-width="1.2"/>
+<text x="118.38" y="859.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">code</text>
+<text x="23" y="835" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">31</text>
+<text x="213.75" y="835" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">25</text>
+<rect x="216.75" y="840" width="280.6" height="30" fill="#ffffff" stroke="#bbbbbb" stroke-width="1.2"/>
+<text x="357.05" y="859.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">–</text>
+<text x="219.75" y="835" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">24</text>
+<text x="494.35" y="835" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">15</text>
+<rect x="497.35" y="840" width="140.6" height="30" fill="#f5f5f5" stroke="#999999" stroke-width="1.2"/>
+<text x="567.65" y="859.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">op</text>
+<text x="500.35" y="835" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">14</text>
+<text x="634.95" y="835" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">10</text>
+<rect x="637.95" y="840" width="56.8" height="30" fill="#fff2cc" stroke="#d6b656" stroke-width="1.2"/>
+<text x="666.35" y="859.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">T</text>
+<text x="640.95" y="835" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">9</text>
+<text x="691.75" y="835" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">8</text>
+<rect x="694.75" y="840" width="225.25" height="30" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.2"/>
+<text x="807.38" y="859.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">R (133), V (132)</text>
+<text x="697.75" y="835" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">7</text>
+<text x="917" y="835" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">0</text>
+</svg>

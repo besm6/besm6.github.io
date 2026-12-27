@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="340" viewBox="0 0 940 340">
+<rect width="940" height="340" fill="white"/>
+<path d="M55,170 a155,155 0 1,0 310,0 a155,155 0 1,0 -310,0" fill="#f5f5f5" stroke="#999999" stroke-width="1.4"/>
+<text x="210" y="39" font-family="Helvetica, Arial, sans-serif" font-size="15.6" fill="#333333" text-anchor="middle" font-weight="bold">3</text>
+<path d="M94,170 a116,116 0 1,0 232,0 a116,116 0 1,0 -232,0" fill="#d5e8d4" stroke="#82b366" stroke-width="1.4"/>
+<text x="210" y="78" font-family="Helvetica, Arial, sans-serif" font-size="15.6" fill="#333333" text-anchor="middle" font-weight="bold">2</text>
+<path d="M132,170 a78,78 0 1,0 156,0 a78,78 0 1,0 -156,0" fill="#fff2cc" stroke="#d6b656" stroke-width="1.4"/>
+<text x="210" y="116" font-family="Helvetica, Arial, sans-serif" font-size="15.6" fill="#333333" text-anchor="middle" font-weight="bold">1</text>
+<path d="M170,170 a40,40 0 1,0 80,0 a40,40 0 1,0 -80,0" fill="#ffe6cc" stroke="#d79b00" stroke-width="1.4"/>
+<text x="210" y="154" font-family="Helvetica, Arial, sans-serif" font-size="15.6" fill="#333333" text-anchor="middle" font-weight="bold">0</text>
+<line x1="222" y1="180" x2="293.41" y2="226.98" stroke="#333333" stroke-width="1.2"/>
+<polygon points="298,230 291.12,228.73 294.11,224.18" fill="#333333" stroke="none" stroke-width="1"/>
+<line x1="115" y1="180" x2="76.99" y2="197.68" stroke="#333333" stroke-width="1.2"/>
+<polygon points="72,200 76.7,194.81 79,199.75" fill="#333333" stroke="none" stroke-width="1"/>
+<line x1="345" y1="140" x2="275.35" y2="156.72" stroke="#d62728" stroke-width="1.2" stroke-dasharray="5 4"/>
+<polygon points="270,158 275.63,153.84 276.91,159.15" fill="#d62728" stroke="none" stroke-width="1"/>
+<text x="430" y="70" font-family="Helvetica, Arial, sans-serif" font-size="14.95" fill="#333333" text-anchor="start">LEV — level of the running program (0 = most privileged)</text>
+<text x="430" y="93.92" font-family="Helvetica, Arial, sans-serif" font-size="14.95" fill="#333333" text-anchor="start">WL — write level of the segment</text>
+<text x="430" y="117.84" font-family="Helvetica, Arial, sans-serif" font-size="14.95" fill="#333333" text-anchor="start">RL — read level of the segment</text>
+<text x="430" y="141.76" font-family="Helvetica, Arial, sans-serif" font-size="14.95" fill="#333333" text-anchor="start"></text>
+<text x="430" y="165.68" font-family="Helvetica, Arial, sans-serif" font-size="14.95" fill="#333333" text-anchor="start">read allowed if LEV ≤ RL</text>
+<text x="430" y="189.6" font-family="Helvetica, Arial, sans-serif" font-size="14.95" fill="#333333" text-anchor="start">write allowed if LEV ≤ WL</text>
+<text x="430" y="213.52" font-family="Helvetica, Arial, sans-serif" font-size="14.95" fill="#333333" text-anchor="start">intermodule jump allowed if LEV ≤ entry level</text>
+<text x="430" y="237.44" font-family="Helvetica, Arial, sans-serif" font-size="14.95" fill="#333333" text-anchor="start"></text>
+<text x="430" y="261.36" font-family="Helvetica, Arial, sans-serif" font-size="14.95" fill="#333333" text-anchor="start">outward access is allowed, inward is stopped (PROT)</text>
+</svg>

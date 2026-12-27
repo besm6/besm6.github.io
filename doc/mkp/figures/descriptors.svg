@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="265" viewBox="0 0 940 265">
+<rect width="940" height="265" fill="white"/>
+<text x="20" y="16" font-family="Helvetica, Arial, sans-serif" font-size="15.6" fill="#333333" text-anchor="start" font-weight="bold">Physical descriptor (types 10–13)</text>
+<rect x="20" y="40" width="54.75" height="30" fill="#fff2cc" stroke="#d6b656" stroke-width="1.2"/>
+<text x="47.38" y="59.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">type</text>
+<text x="23" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">63</text>
+<text x="71.75" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">60</text>
+<rect x="74.75" y="40" width="310.63" height="30" fill="#d5e8d4" stroke="#82b366" stroke-width="1.2"/>
+<text x="230.07" y="59.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">length</text>
+<text x="77.75" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">59</text>
+<text x="382.38" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">37</text>
+<rect x="385.38" y="40" width="43.6" height="30" fill="#fff2cc" stroke="#d6b656" stroke-width="1.2"/>
+<text x="407.18" y="59.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">WL</text>
+<text x="388.38" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">36</text>
+<text x="425.98" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">35</text>
+<rect x="428.98" y="40" width="43.6" height="30" fill="#fff2cc" stroke="#d6b656" stroke-width="1.2"/>
+<text x="450.78" y="59.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">RL</text>
+<text x="431.98" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">34</text>
+<text x="469.58" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">33</text>
+<rect x="472.58" y="40" width="81.75" height="30" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.2"/>
+<text x="513.46" y="59.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">node</text>
+<text x="475.58" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">32</text>
+<text x="551.33" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">27</text>
+<rect x="554.33" y="40" width="365.67" height="30" fill="#d5e8d4" stroke="#82b366" stroke-width="1.2"/>
+<text x="737.17" y="59.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">physical address</text>
+<text x="557.33" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">26</text>
+<text x="917" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">0</text>
+<text x="20" y="101" font-family="Helvetica, Arial, sans-serif" font-size="15.6" fill="#333333" text-anchor="start" font-weight="bold">Virtual descriptor (types 14–17)</text>
+<rect x="20" y="125" width="56.75" height="30" fill="#fff2cc" stroke="#d6b656" stroke-width="1.2"/>
+<text x="48.38" y="144.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">type</text>
+<text x="23" y="120" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">63</text>
+<text x="73.75" y="120" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">60</text>
+<rect x="76.75" y="125" width="322.63" height="30" fill="#d5e8d4" stroke="#82b366" stroke-width="1.2"/>
+<text x="238.07" y="144.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">length</text>
+<text x="79.75" y="120" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">59</text>
+<text x="396.38" y="120" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">37</text>
+<rect x="399.38" y="125" width="196.94" height="30" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.2"/>
+<text x="497.85" y="144.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">partition</text>
+<text x="402.38" y="120" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">36</text>
+<text x="593.32" y="120" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">23</text>
+<rect x="596.32" y="125" width="323.68" height="30" fill="#d5e8d4" stroke="#82b366" stroke-width="1.2"/>
+<text x="758.16" y="144.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">address in the partition</text>
+<text x="599.32" y="120" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">22</text>
+<text x="917" y="120" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">0</text>
+<text x="20" y="186" font-family="Helvetica, Arial, sans-serif" font-size="15.6" fill="#333333" text-anchor="start" font-weight="bold">Partition descriptor (row of the partition table)</text>
+<rect x="20" y="210" width="43.6" height="30" fill="#ffffff" stroke="#bbbbbb" stroke-width="1.2"/>
+<text x="41.8" y="229.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">–</text>
+<text x="23" y="205" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">63</text>
+<text x="60.6" y="205" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">62</text>
+<rect x="63.6" y="210" width="51.75" height="30" fill="#fff2cc" stroke="#d6b656" stroke-width="1.2"/>
+<text x="89.48" y="229.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">type</text>
+<text x="66.6" y="205" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">61</text>
+<text x="112.35" y="205" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">60</text>
+<rect x="115.35" y="210" width="294.63" height="30" fill="#d5e8d4" stroke="#82b366" stroke-width="1.2"/>
+<text x="262.67" y="229.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">length</text>
+<text x="118.35" y="205" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">59</text>
+<text x="406.98" y="205" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">37</text>
+<rect x="409.98" y="210" width="43.6" height="30" fill="#fff2cc" stroke="#d6b656" stroke-width="1.2"/>
+<text x="431.78" y="229.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">WL</text>
+<text x="412.98" y="205" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">36</text>
+<text x="450.58" y="205" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">35</text>
+<rect x="453.58" y="210" width="43.6" height="30" fill="#fff2cc" stroke="#d6b656" stroke-width="1.2"/>
+<text x="475.38" y="229.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">RL</text>
+<text x="456.58" y="205" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">34</text>
+<text x="494.18" y="205" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">33</text>
+<rect x="497.18" y="210" width="76.75" height="30" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.2"/>
+<text x="535.56" y="229.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">node</text>
+<text x="500.18" y="205" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">32</text>
+<text x="570.93" y="205" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">27</text>
+<rect x="573.93" y="210" width="346.07" height="30" fill="#d5e8d4" stroke="#82b366" stroke-width="1.2"/>
+<text x="746.97" y="229.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">physical address</text>
+<text x="576.93" y="205" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">26</text>
+<text x="917" y="205" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">0</text>
+</svg>

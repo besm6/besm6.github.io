@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="550" viewBox="0 0 940 550">
+<rect width="940" height="550" fill="white"/>
+<text x="20" y="16" font-family="Helvetica, Arial, sans-serif" font-size="15.6" fill="#333333" text-anchor="start" font-weight="bold">Floating point number</text>
+<rect x="20" y="40" width="183.88" height="30" fill="#fff2cc" stroke="#d6b656" stroke-width="1.2"/>
+<text x="111.94" y="59.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">X  exponent + 1024</text>
+<text x="23" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">63</text>
+<text x="200.88" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">53</text>
+<rect x="203.88" y="40" width="26" height="30" fill="#f5f5f5" stroke="#999999" stroke-width="1.2"/>
+<text x="216.88" y="59.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">S</text>
+<text x="216.88" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="middle">52</text>
+<rect x="229.88" y="40" width="690.12" height="30" fill="#d5e8d4" stroke="#82b366" stroke-width="1.2"/>
+<text x="574.94" y="59.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">K  coefficient, bit 51 = 1</text>
+<text x="232.88" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">51</text>
+<text x="917" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">0</text>
+<text x="20" y="94" font-family="Helvetica, Arial, sans-serif" font-size="15.6" fill="#333333" text-anchor="start" font-weight="bold">UNDEFINED</text>
+<rect x="20" y="118" width="152.6" height="30" fill="#fff2cc" stroke="#d6b656" stroke-width="1.2"/>
+<text x="96.3" y="137.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">0</text>
+<text x="23" y="113" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">63</text>
+<text x="169.6" y="113" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">53</text>
+<rect x="172.6" y="118" width="26" height="30" fill="#f5f5f5" stroke="#999999" stroke-width="1.2"/>
+<text x="185.6" y="137.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">1</text>
+<text x="185.6" y="113" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="middle">52</text>
+<rect x="198.6" y="118" width="721.4" height="30" fill="#d5e8d4" stroke="#82b366" stroke-width="1.2"/>
+<text x="559.3" y="137.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">0</text>
+<text x="201.6" y="113" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">51</text>
+<text x="917" y="113" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">0</text>
+<text x="20" y="172" font-family="Helvetica, Arial, sans-serif" font-size="15.6" fill="#333333" text-anchor="start" font-weight="bold">Integer, word format</text>
+<rect x="20" y="196" width="449.6" height="30" fill="#ffffff" stroke="#bbbbbb" stroke-width="1.2"/>
+<text x="244.8" y="215.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">0</text>
+<text x="23" y="191" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">63</text>
+<text x="466.6" y="191" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">32</text>
+<rect x="469.6" y="196" width="450.4" height="30" fill="#d5e8d4" stroke="#82b366" stroke-width="1.2"/>
+<text x="694.8" y="215.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">two's complement integer</text>
+<text x="472.6" y="191" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">31</text>
+<text x="917" y="191" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">0</text>
+<text x="20" y="250" font-family="Helvetica, Arial, sans-serif" font-size="15.6" fill="#333333" text-anchor="start" font-weight="bold">Short integer (shift count)</text>
+<rect x="20" y="274" width="753.5" height="30" fill="#ffffff" stroke="#bbbbbb" stroke-width="1.2"/>
+<text x="396.75" y="293.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">not used</text>
+<text x="23" y="269" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">63</text>
+<text x="770.5" y="269" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">7</text>
+<rect x="773.5" y="274" width="146.5" height="30" fill="#d5e8d4" stroke="#82b366" stroke-width="1.2"/>
+<text x="846.75" y="293.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">signed integer</text>
+<text x="776.5" y="269" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">6</text>
+<text x="917" y="269" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">0</text>
+<text x="20" y="328" font-family="Helvetica, Arial, sans-serif" font-size="15.6" fill="#333333" text-anchor="start" font-weight="bold">Binary number, bit set</text>
+<rect x="20" y="352" width="900" height="30" fill="#d5e8d4" stroke="#82b366" stroke-width="1.2"/>
+<text x="470" y="371.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">64 bits</text>
+<text x="23" y="347" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">63</text>
+<text x="917" y="347" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">0</text>
+<text x="20" y="406" font-family="Helvetica, Arial, sans-serif" font-size="15.6" fill="#333333" text-anchor="start" font-weight="bold">Logical value</text>
+<rect x="20" y="430" width="857.2" height="30" fill="#ffffff" stroke="#bbbbbb" stroke-width="1.2"/>
+<text x="448.6" y="449.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">0</text>
+<text x="23" y="425" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">63</text>
+<text x="874.2" y="425" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">1</text>
+<rect x="877.2" y="430" width="42.8" height="30" fill="#fff2cc" stroke="#d6b656" stroke-width="1.2"/>
+<text x="898.6" y="449.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">0/1</text>
+<text x="898.6" y="425" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="middle">0</text>
+<text x="20" y="484" font-family="Helvetica, Arial, sans-serif" font-size="15.6" fill="#333333" text-anchor="start" font-weight="bold">Semaphore</text>
+<rect x="20" y="508" width="70.63" height="30" fill="#fff2cc" stroke="#d6b656" stroke-width="1.2"/>
+<text x="55.31" y="527.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">closed</text>
+<text x="55.31" y="503" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="middle">63</text>
+<rect x="90.63" y="508" width="98.94" height="30" fill="#fff2cc" stroke="#d6b656" stroke-width="1.2"/>
+<text x="140.1" y="527.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">interrupt</text>
+<text x="140.1" y="503" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="middle">62</text>
+<rect x="189.57" y="508" width="730.43" height="30" fill="#d5e8d4" stroke="#82b366" stroke-width="1.2"/>
+<text x="554.78" y="527.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">receipt</text>
+<text x="192.57" y="503" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">61</text>
+<text x="917" y="503" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">0</text>
+</svg>

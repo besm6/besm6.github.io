@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="380" viewBox="0 0 940 380">
+<rect width="940" height="380" fill="white"/>
+<text x="20" y="21" font-family="Helvetica, Arial, sans-serif" font-size="15.6" fill="#333333" text-anchor="start" font-weight="bold">SIT register</text>
+<rect x="20" y="45" width="26" height="30" fill="#fff2cc" stroke="#d6b656" stroke-width="1.2"/>
+<text x="33" y="64.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">B</text>
+<text x="33" y="40" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="middle">24</text>
+<rect x="46" y="45" width="61.19" height="30" fill="#fff2cc" stroke="#d6b656" stroke-width="1.2"/>
+<text x="76.59" y="64.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">N = 3</text>
+<text x="49" y="40" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">23</text>
+<text x="104.19" y="40" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">20</text>
+<rect x="107.19" y="45" width="292.81" height="30" fill="#d5e8d4" stroke="#82b366" stroke-width="1.2"/>
+<text x="253.59" y="64.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">ADDR</text>
+<text x="110.19" y="40" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">19</text>
+<text x="397" y="40" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">0</text>
+<rect x="20" y="150" width="230" height="44" fill="#ffe6cc" stroke="#d79b00" stroke-width="1.2" rx="3"/>
+<text x="135" y="177.46" font-family="Helvetica, Arial, sans-serif" font-size="15.6" fill="#333333" text-anchor="middle">RAISE 1, level</text>
+<text x="20" y="232" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="start">found here if SIT.B = 0, N &gt; 1, LEV ≤ level;</text>
+<text x="20" y="254" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="start">otherwise save areas are popped until</text>
+<text x="20" y="276" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="start">a context that satisfies this comes back</text>
+<text x="760" y="20" font-family="Helvetica, Arial, sans-serif" font-size="15.6" fill="#333333" text-anchor="middle" font-weight="bold">code segment</text>
+<line x1="600" y1="30" x2="600" y2="370" stroke="#333333" stroke-width="1"/>
+<line x1="920" y1="30" x2="920" y2="370" stroke="#333333" stroke-width="1"/>
+<rect x="600" y="50" width="320" height="34" fill="#fff2cc" stroke="#d6b656" stroke-width="1.2"/>
+<text x="760" y="72" font-family="Helvetica, Arial, sans-serif" font-size="14.95" fill="#333333" text-anchor="middle">JMP handler 0</text>
+<rect x="600" y="84" width="320" height="34" fill="#fff2cc" stroke="#d6b656" stroke-width="1.2"/>
+<text x="760" y="106" font-family="Helvetica, Arial, sans-serif" font-size="14.95" fill="#333333" text-anchor="middle">JMP handler 1</text>
+<rect x="600" y="118" width="320" height="34" fill="#fff2cc" stroke="#d6b656" stroke-width="1.2"/>
+<text x="760" y="140" font-family="Helvetica, Arial, sans-serif" font-size="14.95" fill="#333333" text-anchor="middle">JMP handler 2</text>
+<rect x="600" y="190" width="320" height="40" fill="#d5e8d4" stroke="#82b366" stroke-width="1.2"/>
+<text x="760" y="215" font-family="Helvetica, Arial, sans-serif" font-size="14.95" fill="#333333" text-anchor="middle">handler 0</text>
+<rect x="600" y="250" width="320" height="40" fill="#d5e8d4" stroke="#82b366" stroke-width="1.2"/>
+<text x="760" y="275" font-family="Helvetica, Arial, sans-serif" font-size="14.95" fill="#333333" text-anchor="middle">handler 1</text>
+<rect x="600" y="310" width="320" height="40" fill="#d5e8d4" stroke="#82b366" stroke-width="1.2"/>
+<text x="760" y="335" font-family="Helvetica, Arial, sans-serif" font-size="14.95" fill="#333333" text-anchor="middle">handler 2</text>
+<path d="M400,60 C480,60 520,52 600,52" fill="none" stroke="#333333" stroke-width="1.2"/>
+<polygon points="600,52 593.55,54.73 593.55,49.27" fill="#333333" stroke="none" stroke-width="1"/>
+<path d="M250,165 C420,160 480,101 600,101" fill="none" stroke="#333333" stroke-width="1.2"/>
+<polygon points="600,101 593.55,103.73 593.55,98.27" fill="#333333" stroke="none" stroke-width="1"/>
+<path d="M600,108 C545,130 545,260 600,270" fill="none" stroke="#333333" stroke-width="1.2"/>
+<polygon points="600,270 593.17,271.53 594.14,266.16" fill="#333333" stroke="none" stroke-width="1"/>
+</svg>

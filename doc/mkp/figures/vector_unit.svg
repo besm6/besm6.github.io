@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="430" viewBox="0 0 940 430">
+<rect width="940" height="430" fill="white"/>
+<rect x="230" y="15" width="480" height="42" fill="#e1d5e7" stroke="#9673a6" stroke-width="1.2" rx="3"/>
+<text x="470" y="41.91" font-family="Helvetica, Arial, sans-serif" font-size="16.9" fill="#333333" text-anchor="middle">processing unit</text>
+<rect x="230" y="170" width="480" height="42" fill="#ffe6cc" stroke="#d79b00" stroke-width="1.2" rx="3"/>
+<text x="470" y="196.91" font-family="Helvetica, Arial, sans-serif" font-size="16.9" fill="#333333" text-anchor="middle">switch</text>
+<rect x="230" y="375" width="680" height="42" fill="#d5e8d4" stroke="#82b366" stroke-width="1.2" rx="3"/>
+<text x="570" y="401.92" font-family="Helvetica, Arial, sans-serif" font-size="16.9" fill="#333333" text-anchor="middle">local memory</text>
+<line x1="270" y1="62.5" x2="270" y2="164.5" stroke="#333333" stroke-width="1.2"/>
+<polygon points="270,170 267.27,163.55 272.73,163.55" fill="#333333" stroke="none" stroke-width="1"/>
+<polygon points="270,57 272.73,63.45 267.27,63.45" fill="#333333" stroke="none" stroke-width="1"/>
+<rect x="256" y="270" width="28" height="46" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.2" rx="3"/>
+<line x1="270" y1="375" x2="270" y2="321.5" stroke="#333333" stroke-width="1.2"/>
+<polygon points="270,316 272.73,322.45 267.27,322.45" fill="#333333" stroke="none" stroke-width="1"/>
+<line x1="270" y1="270" x2="270" y2="217.5" stroke="#333333" stroke-width="1.2"/>
+<polygon points="270,212 272.73,218.45 267.27,218.45" fill="#333333" stroke="none" stroke-width="1"/>
+<line x1="350" y1="62.5" x2="350" y2="164.5" stroke="#333333" stroke-width="1.2"/>
+<polygon points="350,170 347.27,163.55 352.73,163.55" fill="#333333" stroke="none" stroke-width="1"/>
+<polygon points="350,57 352.73,63.45 347.27,63.45" fill="#333333" stroke="none" stroke-width="1"/>
+<rect x="336" y="270" width="28" height="46" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.2" rx="3"/>
+<line x1="350" y1="375" x2="350" y2="321.5" stroke="#333333" stroke-width="1.2"/>
+<polygon points="350,316 352.73,322.45 347.27,322.45" fill="#333333" stroke="none" stroke-width="1"/>
+<line x1="350" y1="270" x2="350" y2="217.5" stroke="#333333" stroke-width="1.2"/>
+<polygon points="350,212 352.73,218.45 347.27,218.45" fill="#333333" stroke="none" stroke-width="1"/>
+<line x1="430" y1="62.5" x2="430" y2="164.5" stroke="#333333" stroke-width="1.2"/>
+<polygon points="430,170 427.27,163.55 432.73,163.55" fill="#333333" stroke="none" stroke-width="1"/>
+<polygon points="430,57 432.73,63.45 427.27,63.45" fill="#333333" stroke="none" stroke-width="1"/>
+<rect x="416" y="270" width="28" height="46" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.2" rx="3"/>
+<line x1="430" y1="375" x2="430" y2="321.5" stroke="#333333" stroke-width="1.2"/>
+<polygon points="430,316 432.73,322.45 427.27,322.45" fill="#333333" stroke="none" stroke-width="1"/>
+<line x1="430" y1="270" x2="430" y2="217.5" stroke="#333333" stroke-width="1.2"/>
+<polygon points="430,212 432.73,218.45 427.27,218.45" fill="#333333" stroke="none" stroke-width="1"/>
+<line x1="510" y1="62.5" x2="510" y2="164.5" stroke="#333333" stroke-width="1.2"/>
+<polygon points="510,170 507.27,163.55 512.73,163.55" fill="#333333" stroke="none" stroke-width="1"/>
+<polygon points="510,57 512.73,63.45 507.27,63.45" fill="#333333" stroke="none" stroke-width="1"/>
+<rect x="496" y="270" width="28" height="46" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.2" rx="3"/>
+<line x1="510" y1="375" x2="510" y2="321.5" stroke="#333333" stroke-width="1.2"/>
+<polygon points="510,316 512.73,322.45 507.27,322.45" fill="#333333" stroke="none" stroke-width="1"/>
+<line x1="510" y1="270" x2="510" y2="217.5" stroke="#333333" stroke-width="1.2"/>
+<polygon points="510,212 512.73,218.45 507.27,218.45" fill="#333333" stroke="none" stroke-width="1"/>
+<line x1="590" y1="62.5" x2="590" y2="164.5" stroke="#333333" stroke-width="1.2"/>
+<polygon points="590,170 587.27,163.55 592.73,163.55" fill="#333333" stroke="none" stroke-width="1"/>
+<polygon points="590,57 592.73,63.45 587.27,63.45" fill="#333333" stroke="none" stroke-width="1"/>
+<rect x="576" y="270" width="28" height="46" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.2" rx="3"/>
+<line x1="590" y1="375" x2="590" y2="321.5" stroke="#333333" stroke-width="1.2"/>
+<polygon points="590,316 592.73,322.45 587.27,322.45" fill="#333333" stroke="none" stroke-width="1"/>
+<line x1="590" y1="270" x2="590" y2="217.5" stroke="#333333" stroke-width="1.2"/>
+<polygon points="590,212 592.73,218.45 587.27,218.45" fill="#333333" stroke="none" stroke-width="1"/>
+<line x1="670" y1="62.5" x2="670" y2="164.5" stroke="#333333" stroke-width="1.2"/>
+<polygon points="670,170 667.27,163.55 672.73,163.55" fill="#333333" stroke="none" stroke-width="1"/>
+<polygon points="670,57 672.73,63.45 667.27,63.45" fill="#333333" stroke="none" stroke-width="1"/>
+<rect x="656" y="270" width="28" height="46" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.2" rx="3"/>
+<line x1="670" y1="375" x2="670" y2="321.5" stroke="#333333" stroke-width="1.2"/>
+<polygon points="670,316 672.73,322.45 667.27,322.45" fill="#333333" stroke="none" stroke-width="1"/>
+<line x1="670" y1="270" x2="670" y2="217.5" stroke="#333333" stroke-width="1.2"/>
+<polygon points="670,212 672.73,218.45 667.27,218.45" fill="#333333" stroke="none" stroke-width="1"/>
+<text x="730" y="110" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="start">6 lines: two operands up,</text>
+<text x="730" y="127.88" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="start">one result down</text>
+<text x="20" y="288" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="start">6 read buffers</text>
+<text x="20" y="305.88" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="start">(16 words each)</text>
+<rect x="820" y="170" width="90" height="42" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.2" rx="3"/>
+<text x="865" y="187.75" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333333" text-anchor="middle">4 inter-</text>
+<text x="865" y="203.35" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333333" text-anchor="middle">mediate</text>
+<line x1="715.5" y1="191" x2="814.5" y2="191" stroke="#333333" stroke-width="1.2"/>
+<polygon points="820,191 813.55,193.73 813.55,188.27" fill="#333333" stroke="none" stroke-width="1"/>
+<polygon points="710,191 716.45,188.27 716.45,193.73" fill="#333333" stroke="none" stroke-width="1"/>
+<rect x="736" y="270" width="28" height="46" fill="#fff2cc" stroke="#d6b656" stroke-width="1.2" rx="3"/>
+<line x1="750" y1="316" x2="750" y2="369.5" stroke="#333333" stroke-width="1.2"/>
+<polygon points="750,375 747.27,368.55 752.73,368.55" fill="#333333" stroke="none" stroke-width="1"/>
+<rect x="786" y="270" width="28" height="46" fill="#fff2cc" stroke="#d6b656" stroke-width="1.2" rx="3"/>
+<line x1="800" y1="316" x2="800" y2="369.5" stroke="#333333" stroke-width="1.2"/>
+<polygon points="800,375 797.27,368.55 802.73,368.55" fill="#333333" stroke="none" stroke-width="1"/>
+<path d="M690,212 L690,240 L750,240 L750,262" fill="none" stroke="#333333" stroke-width="1.2"/>
+<path d="M690,240 L800,240 L800,262" fill="none" stroke="#333333" stroke-width="1.2"/>
+<line x1="750" y1="255" x2="750" y2="264.5" stroke="#333333" stroke-width="1.2"/>
+<polygon points="750,270 747.27,263.55 752.73,263.55" fill="#333333" stroke="none" stroke-width="1"/>
+<line x1="800" y1="255" x2="800" y2="264.5" stroke="#333333" stroke-width="1.2"/>
+<polygon points="800,270 797.27,263.55 802.73,263.55" fill="#333333" stroke="none" stroke-width="1"/>
+<text x="824" y="298" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="start">2 write</text>
+<rect x="20" y="170" width="130" height="42" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.2" rx="3"/>
+<text x="85" y="187.75" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333333" text-anchor="middle">2 packed</text>
+<text x="85" y="203.35" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333333" text-anchor="middle">operands</text>
+<line x1="150" y1="191" x2="224.5" y2="191" stroke="#333333" stroke-width="1.2"/>
+<polygon points="230,191 223.55,193.73 223.55,188.27" fill="#333333" stroke="none" stroke-width="1"/>
+<line x1="85" y1="110" x2="85" y2="164.5" stroke="#333333" stroke-width="1.2"/>
+<polygon points="85,170 82.27,163.55 87.73,163.55" fill="#333333" stroke="none" stroke-width="1"/>
+<text x="20" y="85" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="start">R registers of</text>
+<text x="20" y="102.88" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="start">the scalar units</text>
+</svg>

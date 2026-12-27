@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="330" viewBox="0 0 940 330">
+<rect width="940" height="330" fill="white"/>
+<rect x="20" y="210" width="50" height="44" fill="#f5f5f5" stroke="#999999" stroke-width="1.2"/>
+<rect x="70" y="210" width="50" height="44" fill="#f5f5f5" stroke="#999999" stroke-width="1.2"/>
+<rect x="120" y="210" width="50" height="44" fill="#f5f5f5" stroke="#999999" stroke-width="1.2"/>
+<rect x="170" y="210" width="50" height="44" fill="#d5e8d4" stroke="#82b366" stroke-width="1.2"/>
+<text x="195" y="238" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">v[0]</text>
+<rect x="220" y="210" width="50" height="44" fill="#f5f5f5" stroke="#999999" stroke-width="1.2"/>
+<rect x="270" y="210" width="50" height="44" fill="#f5f5f5" stroke="#999999" stroke-width="1.2"/>
+<rect x="320" y="210" width="50" height="44" fill="#f5f5f5" stroke="#999999" stroke-width="1.2"/>
+<rect x="370" y="210" width="50" height="44" fill="#d5e8d4" stroke="#82b366" stroke-width="1.2"/>
+<text x="395" y="238" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">v[1]</text>
+<rect x="420" y="210" width="50" height="44" fill="#f5f5f5" stroke="#999999" stroke-width="1.2"/>
+<rect x="470" y="210" width="50" height="44" fill="#f5f5f5" stroke="#999999" stroke-width="1.2"/>
+<rect x="520" y="210" width="50" height="44" fill="#f5f5f5" stroke="#999999" stroke-width="1.2"/>
+<rect x="570" y="210" width="50" height="44" fill="#d5e8d4" stroke="#82b366" stroke-width="1.2"/>
+<text x="595" y="238" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">v[2]</text>
+<rect x="620" y="210" width="50" height="44" fill="#f5f5f5" stroke="#999999" stroke-width="1.2"/>
+<rect x="670" y="210" width="50" height="44" fill="#f5f5f5" stroke="#999999" stroke-width="1.2"/>
+<rect x="720" y="210" width="50" height="44" fill="#f5f5f5" stroke="#999999" stroke-width="1.2"/>
+<rect x="770" y="210" width="50" height="44" fill="#d5e8d4" stroke="#82b366" stroke-width="1.2"/>
+<text x="795" y="238" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">v[3]</text>
+<rect x="820" y="210" width="50" height="44" fill="#f5f5f5" stroke="#999999" stroke-width="1.2"/>
+<rect x="870" y="210" width="50" height="44" fill="#f5f5f5" stroke="#999999" stroke-width="1.2"/>
+<text x="20" y="282" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="start">segment start (D)</text>
+<line x1="20" y1="270" x2="20" y2="259.5" stroke="#333333" stroke-width="1.2"/>
+<polygon points="20,254 22.73,260.45 17.27,260.45" fill="#333333" stroke="none" stroke-width="1"/>
+<text x="920" y="282" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="end">segment end: start + length</text>
+<line x1="25.5" y1="192" x2="164.5" y2="192" stroke="#333333" stroke-width="1.2"/>
+<polygon points="170,192 163.55,194.73 163.55,189.27" fill="#333333" stroke="none" stroke-width="1"/>
+<polygon points="20,192 26.45,189.27 26.45,194.73" fill="#333333" stroke="none" stroke-width="1"/>
+<text x="95" y="182" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">I(A) + offset</text>
+<path d="M195,210 C245,150 345,150 395,208" fill="none" stroke="#333333" stroke-width="1.2"/>
+<polygon points="395,208 388.73,204.9 392.85,201.34" fill="#333333" stroke="none" stroke-width="1"/>
+<text x="295" y="157" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">step</text>
+<path d="M395,210 C445,150 545,150 595,208" fill="none" stroke="#333333" stroke-width="1.2"/>
+<polygon points="595,208 588.73,204.9 592.85,201.34" fill="#333333" stroke="none" stroke-width="1"/>
+<text x="495" y="157" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">step</text>
+<path d="M595,210 C645,150 745,150 795,208" fill="none" stroke="#333333" stroke-width="1.2"/>
+<polygon points="795,208 788.73,204.9 792.85,201.34" fill="#333333" stroke="none" stroke-width="1"/>
+<text x="695" y="157" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">step</text>
+<text x="20" y="16" font-family="Helvetica, Arial, sans-serif" font-size="15.6" fill="#333333" text-anchor="start" font-weight="bold">vector halfword</text>
+<rect x="20" y="40" width="26" height="30" fill="#fff2cc" stroke="#d6b656" stroke-width="1.2"/>
+<text x="33" y="59.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">B</text>
+<text x="33" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="middle">24</text>
+<rect x="46" y="40" width="63.6" height="30" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.2"/>
+<text x="77.8" y="59.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">A</text>
+<text x="49" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">23</text>
+<text x="106.6" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">20</text>
+<rect x="109.6" y="40" width="79.6" height="30" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.2"/>
+<text x="149.4" y="59.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">D</text>
+<text x="112.6" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">19</text>
+<text x="186.2" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">15</text>
+<rect x="189.2" y="40" width="112.2" height="30" fill="#ffffff" stroke="#bbbbbb" stroke-width="1.2"/>
+<text x="245.3" y="59.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">…</text>
+<text x="192.2" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">14</text>
+<text x="298.4" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">8</text>
+<rect x="301.4" y="40" width="26" height="30" fill="#fff2cc" stroke="#d6b656" stroke-width="1.2"/>
+<text x="314.4" y="59.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">H</text>
+<text x="314.4" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="middle">7</text>
+<rect x="327.4" y="40" width="112.6" height="30" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.2"/>
+<text x="383.7" y="59.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">R</text>
+<text x="330.4" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">6</text>
+<text x="437" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">0</text>
+<text x="500" y="16" font-family="Helvetica, Arial, sans-serif" font-size="15.6" fill="#333333" text-anchor="start" font-weight="bold">the R register (R &gt; 3, H = 0)</text>
+<rect x="500" y="40" width="213.75" height="30" fill="#d5e8d4" stroke="#82b366" stroke-width="1.2"/>
+<text x="606.88" y="59.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">step</text>
+<text x="503" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">55</text>
+<text x="710.75" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">32</text>
+<rect x="713.75" y="40" width="206.25" height="30" fill="#d5e8d4" stroke="#82b366" stroke-width="1.2"/>
+<text x="816.88" y="59.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">offset</text>
+<text x="716.75" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">22</text>
+<text x="917" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">0</text>
+<line x1="440" y1="55" x2="494.5" y2="55" stroke="#333333" stroke-width="1.2"/>
+<polygon points="500,55 493.55,57.73 493.55,52.27" fill="#333333" stroke="none" stroke-width="1"/>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="330" viewBox="0 0 940 330">
+<rect width="940" height="330" fill="white"/>
+<text x="20" y="22" font-family="Helvetica, Arial, sans-serif" font-size="15.6" fill="#333333" text-anchor="start">physical R registers 0–177; R0–R3 are never shifted</text>
+<rect x="20" y="60" width="844.8" height="34" fill="#f5f5f5" stroke="#999999" stroke-width="1"/>
+<rect x="20" y="60" width="26.4" height="34" fill="#fff2cc" stroke="#d6b656" stroke-width="1"/>
+<rect x="257.6" y="60" width="211.2" height="34" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.4"/>
+<text x="363.2" y="83" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">caller: virtual 4–RLIM</text>
+<line x1="25.5" y1="112" x2="225.7" y2="112" stroke="#333333" stroke-width="1.2"/>
+<polygon points="231.2,112 224.75,114.73 224.75,109.27" fill="#333333" stroke="none" stroke-width="1"/>
+<polygon points="20,112 26.45,109.27 26.45,114.73" fill="#333333" stroke="none" stroke-width="1"/>
+<text x="125.6" y="130" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">RBASE</text>
+<line x1="236.7" y1="112" x2="463.3" y2="112" stroke="#333333" stroke-width="1.2"/>
+<polygon points="468.8,112 462.35,114.73 462.35,109.27" fill="#333333" stroke="none" stroke-width="1"/>
+<polygon points="231.2,112 237.65,109.27 237.65,114.73" fill="#333333" stroke="none" stroke-width="1"/>
+<text x="350" y="130" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">RLIM</text>
+<text x="20" y="318" font-family="Helvetica, Arial, sans-serif" font-size="15.6" fill="#333333" text-anchor="start">RWS base, lim:  RBASE := RBASE + RLIM − base,  RLIM := lim</text>
+<rect x="20" y="214" width="844.8" height="34" fill="#f5f5f5" stroke="#999999" stroke-width="1"/>
+<rect x="20" y="214" width="26.4" height="34" fill="#fff2cc" stroke="#d6b656" stroke-width="1"/>
+<rect x="402.8" y="214" width="277.2" height="34" fill="#d5e8d4" stroke="#82b366" stroke-width="1.4"/>
+<text x="541.4" y="237" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">callee: virtual 4–lim</text>
+<line x1="402.8" y1="94" x2="402.8" y2="214" stroke="#808080" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="468.8" y1="94" x2="468.8" y2="268" stroke="#808080" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="408.3" y1="262" x2="463.3" y2="262" stroke="#333333" stroke-width="1.2"/>
+<polygon points="468.8,262 462.35,264.73 462.35,259.27" fill="#333333" stroke="none" stroke-width="1"/>
+<polygon points="402.8,262 409.25,259.27 409.25,264.73" fill="#333333" stroke="none" stroke-width="1"/>
+<text x="435.8" y="286" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">overlap: base − 3 registers</text>
+</svg>

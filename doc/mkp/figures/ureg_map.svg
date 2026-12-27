@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="510" viewBox="0 0 940 510">
+<rect width="940" height="510" fill="white"/>
+<text x="20" y="50" font-family="Helvetica, Arial, sans-serif" font-size="15.6" fill="#333333" text-anchor="start" font-weight="bold">IVEC, STKX</text>
+<rect x="230" y="30" width="123.6" height="30" fill="#ffffff" stroke="#bbbbbb" stroke-width="1.2"/>
+<text x="291.8" y="49.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">0</text>
+<text x="233" y="25" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">27</text>
+<text x="350.6" y="25" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">23</text>
+<rect x="353.6" y="30" width="566.4" height="30" fill="#d5e8d4" stroke="#82b366" stroke-width="1.2"/>
+<text x="636.8" y="49.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">address</text>
+<text x="356.6" y="25" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">22</text>
+<text x="917" y="25" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">0</text>
+<text x="20" y="112" font-family="Helvetica, Arial, sans-serif" font-size="15.6" fill="#333333" text-anchor="start" font-weight="bold">TIMER</text>
+<rect x="230" y="92" width="690" height="30" fill="#d5e8d4" stroke="#82b366" stroke-width="1.2"/>
+<text x="575" y="111.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">timer bits 33–6</text>
+<text x="233" y="87" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">27</text>
+<text x="917" y="87" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">0</text>
+<text x="20" y="174" font-family="Helvetica, Arial, sans-serif" font-size="15.6" fill="#333333" text-anchor="start" font-weight="bold">CLOCK, INTR, IBLK</text>
+<rect x="230" y="154" width="690" height="30" fill="#d5e8d4" stroke="#82b366" stroke-width="1.2"/>
+<text x="575" y="173.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">register bits 27–0</text>
+<text x="233" y="149" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">27</text>
+<text x="917" y="149" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">0</text>
+<text x="20" y="236" font-family="Helvetica, Arial, sans-serif" font-size="15.6" fill="#333333" text-anchor="start" font-weight="bold">XINT, XBLK</text>
+<rect x="230" y="216" width="344.6" height="30" fill="#ffffff" stroke="#bbbbbb" stroke-width="1.2"/>
+<text x="402.3" y="235.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">0</text>
+<text x="233" y="211" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">27</text>
+<text x="571.6" y="211" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">14</text>
+<rect x="574.6" y="216" width="345.4" height="30" fill="#d5e8d4" stroke="#82b366" stroke-width="1.2"/>
+<text x="747.3" y="235.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">register bits 13–0</text>
+<text x="577.6" y="211" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">13</text>
+<text x="917" y="211" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">0</text>
+<text x="20" y="298" font-family="Helvetica, Arial, sans-serif" font-size="15.6" fill="#333333" text-anchor="start" font-weight="bold">IDENT</text>
+<rect x="230" y="278" width="135.75" height="30" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.2"/>
+<text x="297.88" y="297.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">MNUM</text>
+<text x="233" y="273" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">27</text>
+<text x="362.75" y="273" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">22</text>
+<rect x="365.75" y="278" width="51.75" height="30" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.2"/>
+<text x="391.63" y="297.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">PNUM</text>
+<text x="391.63" y="273" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="middle">21</text>
+<rect x="417.5" y="278" width="450.2" height="30" fill="#ffffff" stroke="#bbbbbb" stroke-width="1.2"/>
+<text x="642.6" y="297.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">0</text>
+<text x="420.5" y="273" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">20</text>
+<text x="864.7" y="273" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">1</text>
+<rect x="867.7" y="278" width="52.3" height="30" fill="#fff2cc" stroke="#d6b656" stroke-width="1.2"/>
+<text x="893.85" y="297.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">DIAG</text>
+<text x="893.85" y="273" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="middle">0</text>
+<text x="20" y="360" font-family="Helvetica, Arial, sans-serif" font-size="15.6" fill="#333333" text-anchor="start" font-weight="bold">RWIN</text>
+<rect x="230" y="340" width="61.19" height="30" fill="#fff2cc" stroke="#d6b656" stroke-width="1.2"/>
+<text x="260.6" y="359.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">write</text>
+<text x="260.6" y="335" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="middle">27</text>
+<rect x="291.19" y="340" width="162.82" height="30" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.2"/>
+<text x="372.6" y="359.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">CMPR number</text>
+<text x="294.19" y="335" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">26</text>
+<text x="451.01" y="335" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">20</text>
+<rect x="454.01" y="340" width="232.75" height="30" fill="#d5e8d4" stroke="#82b366" stroke-width="1.2"/>
+<text x="570.38" y="359.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">RLIM</text>
+<text x="457.01" y="335" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">19</text>
+<text x="683.76" y="335" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">10</text>
+<rect x="686.76" y="340" width="233.24" height="30" fill="#d5e8d4" stroke="#82b366" stroke-width="1.2"/>
+<text x="803.38" y="359.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">RBASE</text>
+<text x="689.76" y="335" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">9</text>
+<text x="917" y="335" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">0</text>
+<text x="20" y="422" font-family="Helvetica, Arial, sans-serif" font-size="15.6" fill="#333333" text-anchor="start" font-weight="bold">CMPM</text>
+<rect x="230" y="402" width="66.6" height="30" fill="#ffffff" stroke="#bbbbbb" stroke-width="1.2"/>
+<text x="263.3" y="421.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">0</text>
+<text x="233" y="397" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">27</text>
+<text x="293.6" y="397" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">25</text>
+<rect x="296.6" y="402" width="51.75" height="30" fill="#fff2cc" stroke="#d6b656" stroke-width="1.2"/>
+<text x="322.48" y="421.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">read</text>
+<text x="322.48" y="397" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="middle">24</text>
+<rect x="348.35" y="402" width="61.19" height="30" fill="#fff2cc" stroke="#d6b656" stroke-width="1.2"/>
+<text x="378.95" y="421.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">write</text>
+<text x="378.95" y="397" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="middle">23</text>
+<rect x="409.54" y="402" width="510.46" height="30" fill="#d5e8d4" stroke="#82b366" stroke-width="1.2"/>
+<text x="664.77" y="421.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">physical word address</text>
+<text x="412.54" y="397" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">22</text>
+<text x="917" y="397" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">0</text>
+<text x="20" y="484" font-family="Helvetica, Arial, sans-serif" font-size="15.6" fill="#333333" text-anchor="start" font-weight="bold">CMPI</text>
+<rect x="230" y="464" width="70.6" height="30" fill="#ffffff" stroke="#bbbbbb" stroke-width="1.2"/>
+<text x="265.3" y="483.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">0</text>
+<text x="233" y="459" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">27</text>
+<text x="297.6" y="459" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">25</text>
+<rect x="300.6" y="464" width="61.19" height="30" fill="#d5e8d4" stroke="#82b366" stroke-width="1.2"/>
+<text x="331.2" y="483.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">bit 0</text>
+<text x="331.2" y="459" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="middle">24</text>
+<rect x="361.79" y="464" width="558.21" height="30" fill="#d5e8d4" stroke="#82b366" stroke-width="1.2"/>
+<text x="640.89" y="483.95" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="middle">instruction address bits 24–1</text>
+<text x="364.79" y="459" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="start">23</text>
+<text x="917" y="459" font-family="Helvetica, Arial, sans-serif" font-size="11.05" fill="#808080" text-anchor="end">0</text>
+</svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="460" viewBox="0 0 940 460">
+<rect width="940" height="460" fill="white"/>
+<text x="20" y="24" font-family="Helvetica, Arial, sans-serif" font-size="16.9" fill="#333333" text-anchor="start" font-weight="bold">r := (a + b) · |c| − d · e</text>
+<text x="68" y="66" font-family="Helvetica, Arial, sans-serif" font-size="15.6" fill="#333333" text-anchor="middle">a</text>
+<line x1="68" y1="74" x2="94.11" y2="138.9" stroke="#333333" stroke-width="1.2"/>
+<polygon points="96.16,144 91.22,139.04 96.28,137" fill="#333333" stroke="none" stroke-width="1"/>
+<text x="132" y="66" font-family="Helvetica, Arial, sans-serif" font-size="15.6" fill="#333333" text-anchor="middle">b</text>
+<line x1="132" y1="74" x2="105.89" y2="138.9" stroke="#333333" stroke-width="1.2"/>
+<polygon points="103.84,144 103.72,137 108.78,139.04" fill="#333333" stroke="none" stroke-width="1"/>
+<text x="240" y="66" font-family="Helvetica, Arial, sans-serif" font-size="15.6" fill="#333333" text-anchor="middle">c</text>
+<line x1="240" y1="74" x2="240" y2="138.5" stroke="#333333" stroke-width="1.2"/>
+<polygon points="240,144 237.27,137.55 242.73,137.55" fill="#333333" stroke="none" stroke-width="1"/>
+<text x="308" y="66" font-family="Helvetica, Arial, sans-serif" font-size="15.6" fill="#333333" text-anchor="middle">d</text>
+<line x1="308" y1="74" x2="334.11" y2="138.9" stroke="#333333" stroke-width="1.2"/>
+<polygon points="336.16,144 331.22,139.04 336.28,137" fill="#333333" stroke="none" stroke-width="1"/>
+<text x="372" y="66" font-family="Helvetica, Arial, sans-serif" font-size="15.6" fill="#333333" text-anchor="middle">e</text>
+<line x1="372" y1="74" x2="345.89" y2="138.9" stroke="#333333" stroke-width="1.2"/>
+<polygon points="343.84,144 343.72,137 348.78,139.04" fill="#333333" stroke="none" stroke-width="1"/>
+<line x1="100" y1="150" x2="162.62" y2="238.51" stroke="#333333" stroke-width="1.2"/>
+<polygon points="165.8,243 159.85,239.31 164.3,236.16" fill="#333333" stroke="none" stroke-width="1"/>
+<line x1="240" y1="150" x2="177.38" y2="238.51" stroke="#333333" stroke-width="1.2"/>
+<polygon points="174.2,243 175.7,236.16 180.15,239.31" fill="#333333" stroke="none" stroke-width="1"/>
+<line x1="170" y1="250" x2="246.32" y2="338.83" stroke="#333333" stroke-width="1.2"/>
+<polygon points="249.9,343 243.63,339.89 247.77,336.33" fill="#333333" stroke="none" stroke-width="1"/>
+<line x1="340" y1="150" x2="262.2" y2="337.92" stroke="#333333" stroke-width="1.2"/>
+<polygon points="260.1,343 260.05,336 265.08,338.09" fill="#333333" stroke="none" stroke-width="1"/>
+<polygon points="95,145 105,145 105,155 95,155" fill="#333333" stroke="none" stroke-width="1"/>
+<text x="114" y="156" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="start" font-weight="bold">3</text>
+<polygon points="235,145 245,145 245,155 235,155" fill="#333333" stroke="none" stroke-width="1"/>
+<text x="254" y="156" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="start" font-weight="bold">5</text>
+<polygon points="165,245 175,245 175,255 165,255" fill="#333333" stroke="none" stroke-width="1"/>
+<text x="184" y="256" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="start" font-weight="bold">6</text>
+<polygon points="335,145 345,145 345,155 335,155" fill="#333333" stroke="none" stroke-width="1"/>
+<text x="354" y="156" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="start" font-weight="bold">8</text>
+<polygon points="250,345 260,345 260,355 250,355" fill="#333333" stroke="none" stroke-width="1"/>
+<text x="269" y="356" font-family="Helvetica, Arial, sans-serif" font-size="14.3" fill="#333333" text-anchor="start" font-weight="bold">9</text>
+<line x1="255" y1="350" x2="255" y2="404.5" stroke="#333333" stroke-width="1.2"/>
+<polygon points="255,410 252.27,403.55 257.73,403.55" fill="#333333" stroke="none" stroke-width="1"/>
+<text x="255" y="434" font-family="Helvetica, Arial, sans-serif" font-size="15.6" fill="#333333" text-anchor="middle">r</text>
+<text x="490" y="60" font-family="Helvetica, Arial, sans-serif" font-size="14.95" fill="#333333" text-anchor="end">1</text>
+<text x="510" y="60" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="14.95" fill="#333333" text-anchor="start">VBEG</text>
+<text x="650" y="60" font-family="Helvetica, Arial, sans-serif" font-size="14.95" fill="#333333" text-anchor="start">length − 1 in I</text>
+<text x="490" y="98" font-family="Helvetica, Arial, sans-serif" font-size="14.95" fill="#333333" text-anchor="end">2</text>
+<text x="510" y="98" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="14.95" fill="#333333" text-anchor="start">VLD</text>
+<text x="650" y="98" font-family="Helvetica, Arial, sans-serif" font-size="14.95" fill="#333333" text-anchor="start">a</text>
+<text x="490" y="136" font-family="Helvetica, Arial, sans-serif" font-size="14.95" fill="#333333" text-anchor="end">3</text>
+<text x="510" y="136" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="14.95" fill="#333333" text-anchor="start">VBM.FADD</text>
+<text x="650" y="136" font-family="Helvetica, Arial, sans-serif" font-size="14.95" fill="#333333" text-anchor="start">b,  T=2  → t1</text>
+<text x="490" y="174" font-family="Helvetica, Arial, sans-serif" font-size="14.95" fill="#333333" text-anchor="end">4</text>
+<text x="510" y="174" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="14.95" fill="#333333" text-anchor="start">VLD</text>
+<text x="650" y="174" font-family="Helvetica, Arial, sans-serif" font-size="14.95" fill="#333333" text-anchor="start">c</text>
+<text x="490" y="212" font-family="Helvetica, Arial, sans-serif" font-size="14.95" fill="#333333" text-anchor="end">5</text>
+<text x="510" y="212" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="14.95" fill="#333333" text-anchor="start">VUN.FABS</text>
+<text x="650" y="212" font-family="Helvetica, Arial, sans-serif" font-size="14.95" fill="#333333" text-anchor="start">T=2  → t2</text>
+<text x="490" y="250" font-family="Helvetica, Arial, sans-serif" font-size="14.95" fill="#333333" text-anchor="end">6</text>
+<text x="510" y="250" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="14.95" fill="#333333" text-anchor="start">VBI.FMUL</text>
+<text x="650" y="250" font-family="Helvetica, Arial, sans-serif" font-size="14.95" fill="#333333" text-anchor="start">T=0, V=1:  t1 · t2 → t3</text>
+<text x="490" y="288" font-family="Helvetica, Arial, sans-serif" font-size="14.95" fill="#333333" text-anchor="end">7</text>
+<text x="510" y="288" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="14.95" fill="#333333" text-anchor="start">VLD</text>
+<text x="650" y="288" font-family="Helvetica, Arial, sans-serif" font-size="14.95" fill="#333333" text-anchor="start">d</text>
+<text x="490" y="326" font-family="Helvetica, Arial, sans-serif" font-size="14.95" fill="#333333" text-anchor="end">8</text>
+<text x="510" y="326" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="14.95" fill="#333333" text-anchor="start">VBM.FMUL</text>
+<text x="650" y="326" font-family="Helvetica, Arial, sans-serif" font-size="14.95" fill="#333333" text-anchor="start">e,  T=2  → t4</text>
+<text x="490" y="364" font-family="Helvetica, Arial, sans-serif" font-size="14.95" fill="#333333" text-anchor="end">9</text>
+<text x="510" y="364" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="14.95" fill="#333333" text-anchor="start">VBI.FSUB</text>
+<text x="650" y="364" font-family="Helvetica, Arial, sans-serif" font-size="14.95" fill="#333333" text-anchor="start">T=1, V=1:  t3 − t4 → write</text>
+<text x="490" y="402" font-family="Helvetica, Arial, sans-serif" font-size="14.95" fill="#333333" text-anchor="end">10</text>
+<text x="510" y="402" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="14.95" fill="#333333" text-anchor="start">VST</text>
+<text x="650" y="402" font-family="Helvetica, Arial, sans-serif" font-size="14.95" fill="#333333" text-anchor="start">r</text>
+</svg>
